@@ -1,0 +1,14 @@
+# Ruler Configuration File
+# See https://ai.intellectronica.net/ruler for documentation.
+
+default_agents = ["copilot"]
+
+nested = true
+
+[mcp]
+enable = true
+merge_strategy = "merge"
+
+[mcp_servers.markitdown]
+command = "uvx"
+args = ["markitdown-mcp"]

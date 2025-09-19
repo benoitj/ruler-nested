@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@intellectronica/ruler": "^0.3.9"
+  },
+  "scripts": {
+    "ruler": "npx ruler",
+    "apply-default": "ruler apply --verbose",
+    "apply-nested": "ruler apply --verbose --nested --with-mcp"
+  }
+}

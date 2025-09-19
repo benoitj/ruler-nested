@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "markitdown": {
+      "command": "uvx",
+      "args": [
+        "markitdown-mcp"
+      ],
+      "type": "stdio"
+    }
+  }
+}
